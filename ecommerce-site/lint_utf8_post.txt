@@ -1,0 +1,57 @@
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\admin\page.tsx
+  119:14  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+  432:52  warning  'idx' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\cart\page.tsx
+  31:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\categories\page.tsx
+  88:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\checkout\page.tsx
+   40:9   warning  'qrCodeUrl' is assigned a value but never used                                                                                                                                                                                                                                           @typescript-eslint/no-unused-vars
+  308:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\product\[id]\page.tsx
+  82:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\profile\page.tsx
+  352:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\AIChatbot.tsx
+  49:14  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\AISearch.tsx
+  25:28  warning  'setSuggestedFilters' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AIBot.tsx
+   4:18  warning  'AnimatePresence' is defined but never used                                                                  @typescript-eslint/no-unused-vars
+  49:6   warning  React Hook useEffect has a missing dependency: 'messages'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\ForgotPasswordForm.tsx
+  5:10  warning  'authService' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\LoginForm.tsx
+  7:10  warning  'authService' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\OtpVerification.tsx
+  4:10  warning  'motion' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\PremiumAIBot.tsx
+  13:9  warning  'controls' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  14:9  warning  'botRef' is assigned a value but never used    @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\ResetPasswordForm.tsx
+  5:10  warning  'authService' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\SignupForm.tsx
+  7:10  warning  'authService' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\reviews\ProductReviews.tsx
+  25:3  warning  'initialReviewsCount' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\lib\auth-service.ts
+  46:25  warning  '_' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+✖ 21 problems (0 errors, 21 warnings)

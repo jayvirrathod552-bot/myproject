@@ -1,0 +1,348 @@
+.orders-page {
+  padding: 40px 5%;
+  min-height: 80vh;
+  background: var(--background);
+}
+
+.orders-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.orders-title {
+  font-size: 2.2rem;
+  margin-bottom: 2.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.order-card {
+  border-radius: 1.5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+  margin-bottom: 2rem;
+  overflow: hidden;
+  transition: transform 0.3s var(--transition), box-shadow 0.3s var(--transition);
+}
+
+.order-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px 0 rgba(0, 210, 255, 0.15);
+}
+
+.order-header {
+  padding: 1.5rem 2rem;
+  background: rgba(255, 255, 255, 0.02);
+  border-bottom: 1px solid var(--card-border);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.order-meta-group {
+  display: flex;
+  gap: 2.5rem;
+  flex-wrap: wrap;
+}
+
+.meta-item span {
+  display: block;
+  font-size: 0.75rem;
+  opacity: 0.6;
+  margin-bottom: 0.3rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.meta-item strong {
+  font-size: 1rem;
+}
+
+.order-id {
+  text-align: right;
+}
+
+.order-id span {
+  display: block;
+  font-size: 0.75rem;
+  opacity: 0.6;
+  margin-bottom: 0.3rem;
+  letter-spacing: 0.5px;
+}
+
+.order-id strong {
+  opacity: 0.8;
+  font-family: monospace;
+}
+
+/* Stepper Component styling */
+.tracking-section {
+  padding: 2.5rem 2rem;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.stepper-container {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin: 1.5rem 0;
+  padding: 0 1rem;
+}
+
+.stepper-line {
+  position: absolute;
+  top: 15px;
+  left: 3rem;
+  right: 3rem;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  z-index: 1;
+  border-radius: 2px;
+}
+
+.stepper-line-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary), #30d158);
+  box-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 2px;
+}
+
+.stepper-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+  flex: 1;
+}
+
+.step-bubble {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #151515;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  margin-bottom: 0.75rem;
+  transition: all 0.4s ease;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.stepper-step.completed .step-bubble {
+  background: #30d158;
+  border-color: #30d158;
+  color: #000;
+  box-shadow: 0 0 15px rgba(48, 209, 88, 0.4);
+}
+
+.stepper-step.active .step-bubble {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #000;
+  box-shadow: 0 0 20px var(--primary);
+  animation: pulse-glow 2s infinite alternate;
+}
+
+.step-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  opacity: 0.5;
+  text-align: center;
+  transition: opacity 0.3s ease, color 0.3s ease;
+}
+
+.stepper-step.completed .step-label,
+.stepper-step.active .step-label {
+  opacity: 1;
+  color: var(--foreground);
+}
+
+/* Order Details Grid */
+.order-details-grid {
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.item-row {
+  display: flex;
+  gap: 1.2rem;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.01);
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  transition: border-color 0.2s;
+}
+
+.item-row:hover {
+  border-color: rgba(0, 210, 255, 0.1);
+}
+
+.item-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  object-fit: cover;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-name {
+  font-size: 1rem;
+  margin: 0 0 0.3rem 0;
+  font-weight: 600;
+}
+
+.item-meta {
+  font-size: 0.85rem;
+  opacity: 0.6;
+}
+
+.item-total {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--foreground);
+}
+
+.shipping-card {
+  padding: 1.5rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.shipping-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin: 0 0 0.75rem 0;
+  letter-spacing: 0.5px;
+}
+
+.shipping-name {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.shipping-address {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  line-height: 1.5;
+  margin: 0.3rem 0;
+}
+
+.shipping-phone {
+  font-size: 0.85rem;
+  opacity: 0.6;
+  margin: 0.6rem 0 0 0;
+}
+
+/* Empty State */
+.empty-orders {
+  padding: 5rem 2rem;
+  text-align: center;
+  border-radius: 1.5rem;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+}
+
+.empty-icon {
+  font-size: 3.5rem;
+  display: block;
+  margin-bottom: 1.2rem;
+}
+
+.empty-title {
+  font-size: 1.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.empty-desc {
+  opacity: 0.7;
+  margin-bottom: 2rem;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.5;
+}
+
+@keyframes pulse-glow {
+  0% {
+    box-shadow: 0 0 10px var(--primary), 0 0 5px rgba(0, 210, 255, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 25px var(--primary), 0 0 10px rgba(0, 210, 255, 0.8);
+  }
+}
+
+@media (max-width: 800px) {
+  .order-details-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stepper-line {
+    left: 2rem;
+    right: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stepper-container {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-left: 2rem;
+    margin: 1rem 0;
+  }
+  
+  .stepper-line {
+    top: 1rem;
+    left: 15px;
+    width: 4px;
+    height: calc(100% - 2rem);
+  }
+  
+  .stepper-line-fill {
+    width: 100% !important;
+    height: 0%;
+    transition: height 0.8s ease;
+  }
+  
+  .stepper-step {
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    text-align: left;
+  }
+  
+  .step-bubble {
+    margin-bottom: 0;
+  }
+  
+  .step-label {
+    text-align: left;
+  }
+}

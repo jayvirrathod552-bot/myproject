@@ -1,0 +1,374 @@
+
+> ecommerce-site@0.1.0 lint
+> eslint
+
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\scratch\fix_images.js
+  1:12  error  A `require()` style import is forbidden  @typescript-eslint/no-require-imports
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\scratch\list_models.ts
+  5:7  warning  'genAI' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\scripts\generate_products.js
+  3:7  warning  'categories' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\admin\page.tsx
+  119:14  warning  'err' is defined but never used  @typescript-eslint/no-unused-vars
+  432:52  warning  'idx' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\admin\make-admin\route.ts
+  31:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\admin\orders\route.ts
+  11:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  27:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  47:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\admin\products\route.ts
+   34:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   66:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   88:28  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  100:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\admin\stats\route.ts
+  37:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\auth\login\route.ts
+  37:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\auth\signup\route.ts
+  46:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\coupons\validate\route.ts
+  78:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\generate-search\route.ts
+  62:52  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\orders\route.ts
+  22:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\payment\create-order\route.ts
+  89:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\payment\verify\route.ts
+  63:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\products\[id]\reviews\route.ts
+  17:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  47:42  error  A `require()` style import is forbidden   @typescript-eslint/no-require-imports
+  48:47  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  90:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\products\route.ts
+  26:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  71:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\api\seed\route.ts
+  49:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\cart\page.tsx
+  14:32  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  31:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\categories\page.tsx
+  88:17  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\checkout\page.tsx
+   40:9   warning  'qrCodeUrl' is assigned a value but never used                                                                                                                                                                                                                                           @typescript-eslint/no-unused-vars
+  157:30  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  195:34  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  196:52  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  201:19  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                 @typescript-eslint/no-explicit-any
+  295:23  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\product\[id]\page.tsx
+   82:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+  138:26  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\app\profile\page.tsx
+  117:83  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`                                                                                                                                                                                                                          react/no-unescaped-entities
+  202:25  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\AIChatbot.tsx
+  49:14  warning  'error' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\AISearch.tsx
+  18:28  warning  'setSuggestedFilters' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            @typescript-eslint/no-unused-vars
+  32:6   warning  React Hook useEffect has a missing dependency: 'placeholders.length'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              react-hooks/exhaustive-deps
+  75:7   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\AISearch.tsx:75:7
+  73 |     const q = searchParams.get('q');
+  74 |     if (q) {
+> 75 |       setQuery(q || '');
+     |       ^^^^^^^^ Avoid calling setState() directly within an effect
+  76 |       handleSearch(undefined, q || '');
+  77 |     }
+  78 |     // Only sync when the URL search params change, not on every keystroke  react-hooks/set-state-in-effect
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AIBot.tsx
+    4:18  warning  'AnimatePresence' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 @typescript-eslint/no-unused-vars
+   49:6   warning  React Hook useEffect has a missing dependency: 'messages'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-hooks/exhaustive-deps
+  128:30  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AIBot.tsx:128:30
+  126 |                 duration: 4, 
+  127 |                 repeat: Infinity, 
+> 128 |                 repeatDelay: Math.random() * 5 + 2 
+      |                              ^^^^^^^^^^^^^ Cannot call impure function
+  129 |               }}
+  130 |               style={{
+  131 |                 width: '12px',                                                                   react-hooks/purity
+  180:28  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AIBot.tsx:180:28
+  178 |                }}
+  179 |                transition={{ 
+> 180 |                  duration: Math.random() * 5 + 5, 
+      |                            ^^^^^^^^^^^^^ Cannot call impure function
+  181 |                  repeat: Infinity,
+  182 |                  delay: i * 1 
+  183 |                }}                                                                          react-hooks/purity
+  190:24  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AIBot.tsx:190:24
+  188 |                  background: 'var(--neon-blue)',
+  189 |                  borderRadius: '50%',
+> 190 |                  left: Math.random() * 100 + '%',
+      |                        ^^^^^^^^^^^^^ Cannot call impure function
+  191 |                  top: Math.random() * 100 + '%',
+  192 |                  boxShadow: '0:0 8px var(--neon-blue)'
+  193 |                }}  react-hooks/purity
+  191:23  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AIBot.tsx:191:23
+  189 |                  borderRadius: '50%',
+  190 |                  left: Math.random() * 100 + '%',
+> 191 |                  top: Math.random() * 100 + '%',
+      |                       ^^^^^^^^^^^^^ Cannot call impure function
+  192 |                  boxShadow: '0:0 8px var(--neon-blue)'
+  193 |                }}
+  194 |              />                                    react-hooks/purity
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AuthContainer.tsx
+  105:18  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AuthContainer.tsx:105:18
+  103 |             className="particle"
+  104 |             initial={{ 
+> 105 |               x: Math.random() * 100 + '%', 
+      |                  ^^^^^^^^^^^^^ Cannot call impure function
+  106 |               y: Math.random() * 100 + '%',
+  107 |               opacity: Math.random() * 0.5 
+  108 |             }}                                                                react-hooks/purity
+  106:18  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AuthContainer.tsx:106:18
+  104 |             initial={{ 
+  105 |               x: Math.random() * 100 + '%', 
+> 106 |               y: Math.random() * 100 + '%',
+      |                  ^^^^^^^^^^^^^ Cannot call impure function
+  107 |               opacity: Math.random() * 0.5 
+  108 |             }}
+  109 |             animate={{                                                                          react-hooks/purity
+  107:24  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AuthContainer.tsx:107:24
+  105 |               x: Math.random() * 100 + '%', 
+  106 |               y: Math.random() * 100 + '%',
+> 107 |               opacity: Math.random() * 0.5 
+      |                        ^^^^^^^^^^^^^ Cannot call impure function
+  108 |             }}
+  109 |             animate={{ 
+  110 |               y: [null, '-20%', '20%'],                                                   react-hooks/purity
+  115:25  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AuthContainer.tsx:115:25
+  113 |             }}
+  114 |             transition={{ 
+> 115 |               duration: Math.random() * 10 + 10, 
+      |                         ^^^^^^^^^^^^^ Cannot call impure function
+  116 |               repeat: Infinity,
+  117 |               ease: "linear"
+  118 |             }}                                                                                              react-hooks/purity
+  121:22  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AuthContainer.tsx:121:22
+  119 |             style={{
+  120 |               position: 'absolute',
+> 121 |               width: Math.random() * 3 + 'px',
+      |                      ^^^^^^^^^^^^^ Cannot call impure function
+  122 |               height: Math.random() * 3 + 'px',
+  123 |               background: i % 2 === 0 ? 'var(--neon-blue)' : 'white',
+  124 |               borderRadius: '50%',        react-hooks/purity
+  122:23  error  Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\AuthContainer.tsx:122:23
+  120 |               position: 'absolute',
+  121 |               width: Math.random() * 3 + 'px',
+> 122 |               height: Math.random() * 3 + 'px',
+      |                       ^^^^^^^^^^^^^ Cannot call impure function
+  123 |               background: i % 2 === 0 ? 'var(--neon-blue)' : 'white',
+  124 |               borderRadius: '50%',
+  125 |               zIndex: -1,  react-hooks/purity
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\LoginForm.tsx
+    7:10  warning  'authService' is defined but never used                          @typescript-eslint/no-unused-vars
+   58:19  error    Unexpected any. Specify a different type                         @typescript-eslint/no-explicit-any
+  213:12  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\OtpVerification.tsx
+   4:10  warning  'motion' is defined but never used                               @typescript-eslint/no-unused-vars
+  46:13  error    `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\PremiumAIBot.tsx
+   14:9   warning  'controls' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      @typescript-eslint/no-unused-vars
+   15:9   warning  'botRef' is assigned a value but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        @typescript-eslint/no-unused-vars
+   30:9   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\PremiumAIBot.tsx:30:9
+  28 |     switch (status) {
+  29 |       case 'scanning':
+> 30 |         setMessage('SCANNING SECURE PROTOCOLS...');
+     |         ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  31 |         break;
+  32 |       case 'success':
+  33 |         setMessage('ACCESS GRANTED. WELCOME.');  react-hooks/set-state-in-effect
+  129:33  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\PremiumAIBot.tsx:129:33
+  127 |               animate={{ 
+  128 |                 y: [0, 10, 0],
+> 129 |                 x: side * (80 + Math.random() * 20),
+      |                                 ^^^^^^^^^^^^^ Cannot call impure function
+  130 |                 rotate: side * 45
+  131 |               }}
+  132 |               transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}                                                                                                                                                                                                                                                                                                           react-hooks/purity
+  182:32  error    Error: Cannot call impure function during render
+
+`Math.random` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\PremiumAIBot.tsx:182:32
+  180 |                   duration: status === 'success' ? 0.5 : 4,
+  181 |                   repeat: Infinity,
+> 182 |                   repeatDelay: Math.random() * 5 + 2
+      |                                ^^^^^^^^^^^^^ Cannot call impure function
+  183 |                 }}
+  184 |                 style={{
+  185 |                   width: '14px',                                                                                                                                                                                                                                                                                                                           react-hooks/purity
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\auth\SignupForm.tsx
+   7:10  warning  'authService' is defined but never used   @typescript-eslint/no-unused-vars
+  66:19  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\components\reviews\ProductReviews.tsx
+  25:3  warning  'initialReviewsCount' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\context\AuthContext.tsx
+  27:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\context\AuthContext.tsx:27:7
+  25 |     const savedUser = localStorage.getItem('dropship_user');
+  26 |     if (savedUser) {
+> 27 |       setUser(JSON.parse(savedUser));
+     |       ^^^^^^^ Avoid calling setState() directly within an effect
+  28 |     }
+  29 |   }, []);
+  30 |  react-hooks/set-state-in-effect
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\context\CartContext.tsx
+  34:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\context\CartContext.tsx:34:5
+  32 |       }
+  33 |     }
+> 34 |     setCart(initialCart);
+     |     ^^^^^^^ Avoid calling setState() directly within an effect
+  35 |     setIsMounted(true);
+  36 |   }, []);
+  37 |  react-hooks/set-state-in-effect
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\context\ThemeContext.tsx
+  21:7  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\context\ThemeContext.tsx:21:7
+  19 |     const savedTheme = localStorage.getItem('theme') as Theme;
+  20 |     if (savedTheme) {
+> 21 |       setTheme(savedTheme);
+     |       ^^^^^^^^ Avoid calling setState() directly within an effect
+  22 |     } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+  23 |       setTheme('dark');
+  24 |     }  react-hooks/set-state-in-effect
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\lib\auth-service.ts
+  46:25  warning  '_' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\lib\db.ts
+  14:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  17:23  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\lib\email.ts
+   47:17  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   56:81  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   63:57  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  120:17  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\Users\jayvir\OneDrive\Attachments\Desktop\project 1.1\ecommerce-site\src\lib\search.ts
+  78:11  error  'tokenVariations' is never reassigned. Use 'const' instead  prefer-const
+
+✖ 81 problems (59 errors, 22 warnings)
+  1 error and 0 warnings potentially fixable with the `--fix` option.
+
